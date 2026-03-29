@@ -29,6 +29,5 @@ public class Main {
         System.out.println("Son");
         System.out.println("Son");
         System.out.println("Son");
-        System.out.println("Son");
     }
 }
